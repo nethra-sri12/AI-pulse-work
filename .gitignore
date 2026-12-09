@@ -9,4 +9,4 @@ server/node_modules/
 server/uploads/
 client/dist/
 
-*.log
+*.logn
